@@ -1,0 +1,210 @@
+You are a senior full-stack developer building a complete Django web application for the Blockchain-Based Blue Carbon Registry & MRV System prototype.
+The system mimics blockchain-style transparency, immutability, and tokenization using visual cues and UI (not actual blockchain transactions).
+Use Tailwind CSS for styling and ensure mobile views appear as real app screens even when viewed on desktops.
+No external frameworks like React or Flutter — only Django (Python, HTML, JS, Tailwind).
+
+🏗️ Project Overview
+
+The goal is to design a web-based platform with two main interfaces:
+
+Admin Dashboard (NCCR) – to review, verify, and approve blue carbon restoration projects.
+
+NGO/Community Mobile Interface – to register, upload projects, and track verification status in a mobile-style layout.
+
+The system visually represents a blockchain-based flow:
+
+“Upload → Immutable Record (IPFS mimic) → Verification → Tokenized Credit (Simulation).”
+
+📦 Core Django Apps
+
+Create these Django apps for modularity:
+
+users → Handles registration, login, and role-based authentication (Admin / NGO / Verifier).
+
+projects → Manages blue carbon restoration projects and their uploaded documents.
+
+verification → For NCCR reviewers to verify, approve, or reject project submissions.
+
+dashboard → Admin analytics, verification tracking, and tokenized visualization.
+
+mobile → Contains NGO/community mobile-style pages (HTML pages rendered like mobile screens).
+
+🧩 Key Features
+🧑‍💼 1. Admin (NCCR) Dashboard
+
+Role-based login access for NCCR Officials.
+
+Home dashboard showing metrics:
+
+Total Projects Submitted
+
+Projects Pending Verification
+
+Verified Projects
+
+Tokenized Credits (simulated)
+
+Display visual blockchain-like chain flow:
+
+Document Upload → Hash Generated → On-chain (Simulated Polygon Label) → Verified → Tokenized.
+
+Project Verification Table:
+
+Columns: Project Name | NGO | Date | Status | Actions (Approve / Reject / View Docs)
+
+Analytics Section:
+
+Graphs showing Total Verified Area, Carbon Credits Generated, etc.
+
+“Simulated Blockchain Log” showing project hashes and timestamps (stored in DB).
+
+🌱 2. NGO / Community Mobile UI
+
+Display this as a mobile-style app view (fixed 390px width) centered on the desktop with rounded edges, simulating a phone.
+
+Screens:
+
+Login / Register – NGOs can register with organization name, certificate, and contact info.
+
+Home Dashboard – Displays quick summary:
+
+🌿 Projects Uploaded
+
+✅ Verified Projects
+
+⏳ Pending Verifications
+
+Upload New Project
+
+Fields: Project Name, Latitude, Longitude, Area (ha), Species (dropdown), Seedling Count, Land Paper Upload, NGO Papers, Drone/Field Images.
+
+On submit → shows “Immutable Record Created (Hash: xyz123)” with blockchain-style animation.
+
+My Projects
+
+Card view of all submitted projects with status badges (Pending / Verified / Rejected).
+
+Each card includes project metadata and a “Blockchain Record” mock hash (simulated).
+
+Verification Status
+
+Show timeline: Submitted → Under Review → Verified → Tokenized.
+
+Status updates visually like blockchain confirmations.
+
+Profile & Settings
+
+View and edit NGO profile.
+
+Uploaded certificates and documents.
+
+⚙️ Technical Implementation Details
+
+Backend: Django
+
+Use Django models for users, projects, and verifications.
+
+Add signals to log actions (create hash-like unique IDs to mimic blockchain).
+
+Use SQLite or PostgreSQL for the prototype.
+
+Frontend: Tailwind CSS
+
+Integrate Tailwind via CDN or Django pipeline.
+
+Use gradient backgrounds (bg-gradient-to-b from-sky-300 via-blue-100 to-white).
+
+Cards with glassmorphism effects (bg-white/40 backdrop-blur-lg rounded-2xl).
+
+Responsive layouts for mobile look (max-w-[390px] mx-auto rounded-3xl shadow-xl).
+
+JavaScript:
+
+Basic interactivity: toggling between screens, confirmation animations, progress loaders, simulated blockchain record popups.
+
+Authentication:
+
+Django User model extended with a role field (ADMIN, NGO, VERIFIER).
+
+NGOs see the mobile interface; Admins see the dashboard.
+
+Data Simulation:
+
+For blockchain simulation:
+
+Generate fake IPFS hashes (e.g., QmXyz12345…) and timestamps.
+
+Display fake Polygon transaction IDs like 0x9e2a1f….
+
+🖥️ UI Pages Required
+Desktop (Admin)
+
+/admin/dashboard/ → NCCR overview with charts and stats
+
+/admin/projects/ → Manage and verify projects
+
+/admin/logs/ → Display simulated blockchain logs
+
+/admin/analytics/ → Charts of verified area, carbon credits, etc.
+
+Mobile (NGO)
+
+/mobile/login/
+
+/mobile/register/
+
+/mobile/home/
+
+/mobile/new-project/
+
+/mobile/my-projects/
+
+/mobile/status/<id>/
+
+/mobile/profile/
+
+🎨 Visual Style Guidelines
+
+Theme: Oceanic blue, sea-green, and mangrove tones
+
+Font: Inter or Poppins
+
+Icons: Heroicons or Feather icons (HTML SVGs only)
+
+Effects: Subtle animations using Tailwind transitions
+
+Buttons: Rounded with shadows (rounded-xl shadow-lg hover:scale-105 transition)
+
+Status Colors:
+
+Pending → Yellow
+
+Verified → Green
+
+Rejected → Red
+
+🧠 Bonus Functionalities (Optional but Impressive)
+
+Add a fake blockchain explorer page showing mock transactions per project.
+
+Create a “Carbon Token” simulation panel showing credits minted per hectare.
+
+Add an NCCR Verifier profile with history of approved projects.
+
+Include a map view (using Leaflet or static image placeholder).
+
+🧾 Expected Output
+
+A working Django project folder with:
+
+Functional admin dashboard for NCCR
+
+Simulated blockchain verification flow
+
+Fully responsive mobile-like UI for NGOs
+
+All pages styled with Tailwind CSS only
+
+Interactive elements using minimal JS
+
+SQLite DB with sample NGO and project entries
