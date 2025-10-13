@@ -1,0 +1,7 @@
+crypto_address,crypto_type,name,email,phone,physical_address,bank_details,category,context_snippet,confidence_score
+1BoatSLRHtKNngkdXEeobR76b53LETtpyT,Bitcoin,,,,,,crypto,ame: Alice Johnson Email: alice.johnson@example.com Phone: +1 415-555-2671 Address: 742 Evergreen Terrace Donate BTC to 1BoatSLRHtKNngkdXEeobR76b53LETtpyT or ETH 0x52908400098527886E0F7030069857D2E4169EE7,0.95
+0x52908400098527886E0F7030069857D2E4169EE7,Ethereum,,,,,,crypto,ample.com Phone: +1 415-555-2671 Address: 742 Evergreen Terrace Donate BTC to 1BoatSLRHtKNngkdXEeobR76b53LETtpyT or ETH 0x52908400098527886E0F7030069857D2E4169EE7,0.9
+,,,alice.johnson@example.com,,,,email,Sample HTML Contact Name: Alice Johnson Email: alice.johnson@example.com Phone: +1 415-555-2671 Address: 742 Evergreen Terrace Donate BTC to 1BoatSLRHtKNngkdXEeobR76b53LETtpyT or ETH 0x5290840,0.95
+,,,,415-555-2671,,,phone,Sample HTML Contact Name: Alice Johnson Email: alice.johnson@example.com Phone: +1 415-555-2671 Address: 742 Evergreen Terrace Donate BTC to 1BoatSLRHtKNngkdXEeobR76b53LETtpyT or ETH 0x52908400098527886E0F7030069857,0.8
+,,,,,742 Evergreen Terrace,,physical_address,Sample HTML Contact Name: Alice Johnson Email: alice.johnson@example.com Phone: +1 415-555-2671 Address: 742 Evergreen Terrace Donate BTC to 1BoatSLRHtKNngkdXEeobR76b53LETtpyT or ETH 0x52908400098527886E0F7030069857D2E4169EE7,0.7
+,,Alice Johnson Email,,,,,name,Sample HTML Contact Name: Alice Johnson Email: alice.johnson@example.com Phone: +1 415-555-2671 Address: 742 Evergreen Terrace Donate BTC to 1BoatSLRHtKNngkdXEeobR76,0.7
