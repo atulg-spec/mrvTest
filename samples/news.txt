@@ -1,0 +1,2 @@
+Breaking: Investigators found multiple wallet addresses linked to the scheme. One Bitcoin wallet bc1qw4hr0f3hx8r6v0ns2j9np6zjm4p6c9fegl7kqw and an Ethereum address 0xde709f2102306220921060314715629080e2fb77 were referenced near emails media@press.example and name listed as Name: Robert Paulson.
+Bank details included IBAN GB33BUKB20201555555555 and card 4111 1111 1111 1111.
