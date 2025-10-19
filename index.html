@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OHOME — Smarter. Simpler. Sooner.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Right-side oversized brand -->
+  <div class="side-brand" aria-hidden="true"><span>OHOME</span></div>
+
+  <main class="container">
+    <header class="brand">
+      <div class="logo" aria-hidden="true">
+        <span class="corner tl"></span>
+        <span class="corner tr"></span>
+        <span class="corner bl"></span>
+        <span class="corner br"></span>
+        <span class="dot"></span>
+      </div>
+      <div class="wordmark">OHOME</div>
+      <p class="tagline">Smarter. Simpler. Sooner.</p>
+    </header>
+
+    <section class="forms-grid">
+      <div class="form-column left">
+        <h3 class="eyebrow">GIVEN EXCLUSIVE ACCESS?</h3>
+        <form class="access-form" action="#" method="post" onsubmit="return false;">
+          <label class="sr-only" for="password">Enter password</label>
+          <input id="password" type="password" placeholder="ENTER PASSWORD" />
+          <button type="submit" class="btn">SUBMIT</button>
+          <p class="helper error">The password you've entered is incorrect. Please fill in the form and we'll be in touch with you soon.</p>
+        </form>
+      </div>
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <div class="form-column right">
+        <h3 class="eyebrow">WANT TO KNOW MORE?</h3>
+        <form class="cta-form" action="#" method="post" onsubmit="return false;">
+          <label class="sr-only" for="name">Name</label>
+          <input id="name" type="text" placeholder="NAME" />
+          <label class="sr-only" for="email">Email</label>
+          <input id="email" type="email" placeholder="EMAIL" />
+          <label class="sr-only" for="postcode">Postcode</label>
+          <input id="postcode" type="text" placeholder="POSTCODE" />
+          <button type="submit" class="btn">SUBMIT</button>
+          <p class="helper success">Thank you for your enquiry, we'll be in touch soon!</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Accessibility helper -->
+  <style>
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  </style>
+</body>
+</html>
