@@ -1,0 +1,90 @@
+:root{
+  --bg-deep:#1f3731;           /* darkest green */
+  --bg-soft:#2a423b;           /* mid green */
+  --bg-wash:#314a43;           /* lightest green */
+  --cream:#e8efd8;             /* light text */
+  --cream-70:rgba(232,239,216,.7);
+  --line:#a8b39f;              /* hairlines */
+  --accent:#eec0ad;            /* error / warm */
+  --success:#d6e3c7;           /* success */
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  color:var(--cream);
+  font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji", "Segoe UI Symbol";
+  background:
+    radial-gradient(1200px 600px at 50% 35%, rgba(255,255,255,.08), rgba(0,0,0,0) 60%),
+    linear-gradient(160deg, var(--bg-deep), var(--bg-soft) 55%, var(--bg-wash));
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:40px 24px;
+  position:relative;
+}
+
+/* Gentle vignette */
+body::after{
+  content:"";
+  position:fixed; inset:0;
+  pointer-events:none;
+  background:radial-gradient(1200px 600px at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,.35));
+}
+
+.container{
+  width:min(1120px, 100%);
+}
+
+/* Right-side oversized brand */
+.side-brand{position:fixed; right:0; top:0; bottom:0; width:220px; display:flex; align-items:center; justify-content:center; pointer-events:none;}
+.side-brand span{color:#10221d; opacity:.5; font-family:Montserrat, Inter, sans-serif; font-weight:700; letter-spacing:.04em; font-size:clamp(120px, 28vw, 340px); transform:rotate(90deg); transform-origin:center;}
+
+/* Brand header */
+.brand{ text-align:center; margin-bottom:36px; }
+.logo{ position:relative; width:116px; height:116px; margin:0 auto 10px; }
+.logo .dot{ position:absolute; inset:0; margin:auto; width:64px; height:64px; background:var(--cream); border-radius:50%; }
+.logo .corner{ position:absolute; width:64px; height:64px; background:var(--cream); }
+.logo .corner.tl{ left:0; top:0; border-bottom-right-radius:100% }
+.logo .corner.tr{ right:0; top:0; border-bottom-left-radius:100% }
+.logo .corner.bl{ left:0; bottom:0; border-top-right-radius:100% }
+.logo .corner.br{ right:0; bottom:0; border-top-left-radius:100% }
+.wordmark{ font-family:Montserrat, Inter, sans-serif; font-weight:700; letter-spacing:.2em; color:var(--cream); font-size:28px; }
+.tagline{ margin:12px auto 10px; font-weight:500; color:var(--cream-70); letter-spacing:.02em; font-size:18px; }
+
+/* Forms grid */
+.forms-grid{ position:relative; display:grid; grid-template-columns:1fr 1px 1fr; column-gap:64px; align-items:start; padding:32px 8px; }
+.divider{ background:linear-gradient(180deg, transparent, var(--line) 10%, var(--line) 90%, transparent); width:1px; height:100%; }
+
+.form-column{ padding:10px 4px; }
+.eyebrow{ margin:10px 0 24px; color:var(--cream-70); font-size:12px; letter-spacing:.22em; text-transform:uppercase; font-weight:700; text-align:center; }
+
+form{ max-width:380px; margin:0 auto; text-align:center; }
+input{ width:100%; height:48px; padding:10px 4px; margin:0 0 22px; background:transparent; border:none; border-bottom:1px solid var(--line); color:var(--cream); font-size:14px; letter-spacing:.18em; text-transform:uppercase; outline:none; transition:border-color .2s ease,color .2s ease; }
+input::placeholder{ color:rgba(232,239,216,.55) }
+input:focus{ border-bottom-color:var(--cream) }
+
+.btn{ display:inline-flex; align-items:center; justify-content:center; min-width:160px; height:42px; padding:0 22px; border-radius:999px; border:2px solid var(--cream); background:transparent; color:var(--cream); letter-spacing:.18em; font-weight:600; text-transform:uppercase; cursor:pointer; transition:background-color .2s ease, color .2s ease, border-color .2s ease; }
+.btn:hover{ background:rgba(232,239,216,.08); }
+.btn:active{ transform:translateY(1px) }
+
+.helper{ margin:16px 0 0; font-size:12px; line-height:1.5; color:var(--cream-70) }
+.helper.error{ color:var(--accent) }
+.helper.success{ color:var(--success) }
+
+/* Responsiveness */
+@media (max-width: 980px){
+  .side-brand{ display:none }
+  .forms-grid{ grid-template-columns:1fr; row-gap:36px; }
+  .divider{ display:none }
+  .container{ width:min(760px,100%) }
+}
+
+@media (max-width: 520px){
+  body{ padding:28px 16px }
+  .wordmark{ font-size:24px }
+  .tagline{ font-size:16px }
+  .btn{ min-width:140px; height:40px }
+}
